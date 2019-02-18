@@ -16,12 +16,12 @@ is_iacuc_approved|boolean|NO
 iacuc_study_num|character varying(255)|NO
 effort_approver_username|character varying(255)|NO
 department_administrator_username|character varying(255)|NO
-committee_review_approval|boolean
+committee_review_approval|boolean|NO
 **Research Type**
-use_stem_cells|boolean
-use_embryonic_stem_cells|boolean
-use_vertebrate_animals|boolean
-use_va|boolean
+use_stem_cells|boolean|NO
+use_embryonic_stem_cells|boolean|NO
+use_vertebrate_animals|boolean|NO
+use_va|boolean|NO
 **Research Description**
 is_new|boolean
 not_new_explanation|text
