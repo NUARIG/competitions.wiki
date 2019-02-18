@@ -1,8 +1,8 @@
 Question|Type|Keep?|Note
 ---|---|---|---
 **BASIC**
-submission_title|character varying(255)
-abstract|text
+submission_title|character varying(255)|Yes|What shows in index pages
+abstract|text|Yes|Should we limit to number of characters
 **Documents**
 applicant_biosketch_document_id|integer
 application_document_id|integer
