@@ -29,13 +29,13 @@ is_conflict|boolean|NO
 conflict_explanation|text|NO
 type_of_equipment|character varying|NO
 **Budget**
-direct_project_cost|double precision
-other_funding_sources|text
-cost_sharing_amount|double precision
-cost_sharing_organization|text
-received_previous_support|boolean
-previous_support_description|text
-total_amount_requested|double precision
+direct_project_cost|double precision|NO
+other_funding_sources|text|NO
+cost_sharing_amount|double precision|NO
+cost_sharing_organization|text|NO
+received_previous_support|boolean|NO
+previous_support_description|text|NO
+total_amount_requested|double precision|NO
 **ADDITIONAL QUESTIONS**
-Key Personnel
-team_members?
+Key Personnel|List|OPT|Registered users in the system who can view/edit the application
+<del>team_members?</del>
