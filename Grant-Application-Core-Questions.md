@@ -23,11 +23,11 @@ use_embryonic_stem_cells|boolean|NO
 use_vertebrate_animals|boolean|NO
 use_va|boolean|NO
 **Research Description**
-is_new|boolean
-not_new_explanation|text
-is_conflict|boolean
-conflict_explanation|text
-type_of_equipment|character varying
+is_new|boolean|NO
+not_new_explanation|text|NO
+is_conflict|boolean|NO
+conflict_explanation|text|NO
+type_of_equipment|character varying|NO
 **Budget**
 direct_project_cost|double precision
 other_funding_sources|text
