@@ -86,6 +86,7 @@ You can now skip the SP section of the tutorial and do the following in your exi
 
 2. You will need to make changes to the following settings for devise_saml_authenticatable, whereever those are located. Below is where they are housed in ARIG's Competitions application.
   /config/secrets.yml
+
     `idp_cert: <VALUE FOUND IN SIMPLE SAML METADATA AT X509Certificate of the above metadata URL>`
 
 
