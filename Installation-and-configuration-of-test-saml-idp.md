@@ -14,19 +14,18 @@ Set up and install the SSO SAML Test Environment using the following tutorial.
 
 INSTRUCTIONS
 1. Pull the docker container
-  CLI:
     `docker pull kristophjunge/test-saml-idp`
 
 2. Run the docker container.
   - My command was slightly different than the tutorial. It would not take the name argument, so I skipped it. Also note the values  entered. The two global variables will be used again later. If you are using devise_saml_authenticatable, the SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE will probably be the same as below. The SIMPLESAMLPHP_SP_ENTITY_ID can be whatever you want but you will need to set this inside your application configurations.
 
-  CLI:
     `docker run -p 8080:8080 -p 8443:8443 -e SIMPLESAMLPHP_SP_ENTITY_ID=comp1 -e SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE=http://localhost:3000/users/saml/auth -d kristophjunge/test-saml-idp`
 
   Double check that the container is running. This can be done one of three ways.
     - Check in Docker Desktop or by
     - navigate to http://localhost:8080/simplesaml
     - CLI: command
+
       `docker ps`
 
 3. Test logging in as users
@@ -55,12 +54,14 @@ INSTRUCTIONS
   Open a CLI window for the container. This can be done in two ways.
     - There is a button for this in Docker Desktop in the Containers/Apps list view.
     - Or you can run the following command replacing the longs string with your docker container process.
+
       `docker exec -it b93d64d232aa30be6fe36c348c1595a5b9e271ce96565e538ca71a88abb74076 /bin/sh`
 
   Then add your users to the following file using the format below. Find a list of all my development users at the end of this file.
     The attribute map here should use the lefthand values from your application's attribute map (found in the SP application's /config/competitions_config.yml file).
 
     /var/www/simplesamlphp/config/authsources.php
+
 
 ```
     'jd1@x.edu:secret' => array(
@@ -86,6 +87,7 @@ You can now skip the SP section of the tutorial and do the following in your exi
 
   /config/competitions_config_yaml
     Example from ARIG's Competitions application.
+
 
 ```
       idp_entity_id: <SIMPLESAMLPHP_SP_ENTITY_ID from step 2 above>
