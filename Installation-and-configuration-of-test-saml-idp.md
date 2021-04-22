@@ -67,9 +67,9 @@ INSTRUCTIONS
 *  There is a button for this in Docker Desktop in the Containers/Apps list view.
 *  Or you can run the following command replacing the longs string with your docker container process.
 
-      `docker exec -it b93d64d232aa30be6fe36c348c1595a5b9e271ce96565e538ca71a88abb74076 /bin/sh`
+      `docker exec -it <YOUR_DOCKER_PROCESS> /bin/sh`
 
-  Then add your users to the following file using the format below. Find a list of all my development users at the end of this file.
+5. Then add your users to the following file using the format below. Find a list of all my development users at the end of this file.
     The attribute map here should use the lefthand values from your application's attribute map (found in the SP application's /config/competitions_config.yml file).
 
     /var/www/simplesamlphp/config/authsources.php
@@ -128,7 +128,6 @@ CONGRATULATIONS: YOUR SP IS CONFIGURED.
 
 YOU SHOULD NOW BE ABLE TO LOGIN TO IT USING THE USERS YOU CREATED.
 
-There may still be some issues with SP initiated logouts (https://github.com/kristophjunge/docker-test-saml-idp/issues/29).
 
 
 APPPENDIX OF USERS
