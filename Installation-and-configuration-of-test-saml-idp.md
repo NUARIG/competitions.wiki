@@ -18,7 +18,9 @@ Set up and install the SSO SAML Test Environment using the following tutorial.
 INSTRUCTIONS
 1. Pull the docker container
 
-    `docker pull kristophjunge/test-saml-idp`
+```
+    docker pull kristophjunge/test-saml-idp
+```
 
 2. Run the docker container.
   - My command was slightly different than the tutorial. It would not take the name argument, so I skipped it. Also note the values  entered. The two global variables will be used again later. If you are using devise_saml_authenticatable, the SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE will probably be the same as below. The SIMPLESAMLPHP_SP_ENTITY_ID can be whatever you want but you will need to set this inside your application configurations. The SIMPLESAMLPHP_SP_SINGLE_LOGOUT_SERVICE is where you want the IDP to send SAMLResponse and the user once the IDP logout SAMLRequest has been processed.
@@ -38,7 +40,9 @@ INSTRUCTIONS
 *  navigate to http://localhost:8080/simplesaml
 *  CLI: command
 
-      `docker ps`
+```
+      docker ps
+```
 
 3. Test logging in as users
   The application comes with two default users. Test at least one of them  with the following.
@@ -55,7 +59,7 @@ INSTRUCTIONS
 *  Visit http://localhost:8080/simplesaml
 *  Click the "Authentication" tab
 *  Click the "Test configured authentication sources" link
-*. Log in as user1:user1pass
+*  Log in as user1:user1pass
 
   To log in as an administrator
 *  Click the "Authentication" tab
@@ -63,11 +67,13 @@ INSTRUCTIONS
 *  Log in as admin:secret
 
 4. Add your users with their necessary attributes to the idp
-  Open a CLI window for the container. This can be done in two ways.
+*  Open a CLI window for the container. This can be done in two ways.
 *  There is a button for this in Docker Desktop in the Containers/Apps list view.
 *  Or you can run the following command replacing the longs string with your docker container process.
 
-      `docker exec -it <YOUR_DOCKER_PROCESS> /bin/sh`
+```
+      docker exec -it <YOUR_DOCKER_PROCESS> /bin/sh
+```
 
 5. Then add your users to the following file using the format below. Find a list of all my development users at the end of this file.
     The attribute map here should use the lefthand values from your application's attribute map (found in the SP application's /config/competitions_config.yml file).
@@ -95,8 +101,9 @@ You can now skip the SP section of the tutorial and do the following in your exi
 2. You will need to make changes to the following settings for devise_saml_authenticatable, whereever those are located. Below is where they are housed in ARIG's Competitions application.
   /config/secrets.yml
 
-    `idp_cert: <VALUE FOUND IN SIMPLE SAML METADATA AT X509Certificate of the above metadata URL>`
-
+```
+    idp_cert: <VALUE FOUND IN SIMPLE SAML METADATA AT X509Certificate of the above metadata URL>
+```
 
   /config/competitions_config_yaml
     Example from ARIG's Competitions application.
