@@ -10,7 +10,7 @@ Set up and install the SSO SAML Test Environment using the following tutorial.
 
     https://medium.com/disney-streaming/setup-a-single-sign-on-saml-test-environment-with-docker-and-nodejs-c53fc1a984c9
 
-  The above medium post was written utilizes the following docker container and more information for installation can be found here.
+  The above medium post utilizes the following docker container and more information for installation can be found here.
 
     https://hub.docker.com/r/kristophjunge/test-saml-idp
 
