@@ -173,41 +173,41 @@ APPPENDIX OF USERS
         ),
 
         'dy1:secret' => array(
-            'uid' => array('dy1@vu.org'),
+            'uid' => array('dy1@velourunderground.org'),
             'eduPersonAffiliation' => array('vu'),
-            'email' => 'd-yule@vu.org',
+            'email' => 'd-yule@velourunderground.org',
             'firstname' => 'Doug',
             'lastname' => 'Yule',
         ),
 
         'jc1:secret' => array(
-            'uid' => array('jc1@vu.org'),
+            'uid' => array('jc1@velourunderground.org'),
             'eduPersonAffiliation' => array('vu'),
-            'email' => 'j-cale@vu.org',
+            'email' => 'j-cale@velourunderground.org',
             'firstname' => 'John',
             'lastname' => 'Cale',
         ),
 
         'lr1:secret' => array(
-            'uid' => array('lr1@vu.org'),
+            'uid' => array('lr1@velourunderground.org'),
             'eduPersonAffiliation' => array('vu'),
-            'email' => 'l-reed@vu.org',
+            'email' => 'l-reed@velourunderground.org',
             'firstname' => 'Lou',
             'lastname' => 'Reed',
         ),
 
         'mt1:secret' => array(
-            'uid' => array('mt1@vu.org'),
+            'uid' => array('mt1@velourunderground.org'),
             'eduPersonAffiliation' => array('vu'),
-            'email' => 'm-tucker@vu.org',
+            'email' => 'm-tucker@velourunderground.org',
             'firstname' => 'Moe',
             'lastname' => 'Tucker',
         ),
 
         'sm1:secret' => array(
-            'uid' => array('sm1@vu.org'),
+            'uid' => array('sm1@velourunderground.org'),
             'eduPersonAffiliation' => array('vu'),
-            'email' => 's-morrison@vu.org',
+            'email' => 's-morrison@velourunderground.org',
             'firstname' => 'Sterling',
             'lastname' => 'Morrison',
         ),
