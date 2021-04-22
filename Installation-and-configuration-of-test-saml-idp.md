@@ -52,20 +52,20 @@ INSTRUCTIONS
 ```
 
   To test login
-*     Visit http://localhost:8080/simplesaml
-*     Click the "Authentication" tab
-*     Click the "Test configured authentication sources" link
-*     Log in as user1:user1pass
+*  Visit http://localhost:8080/simplesaml
+*  Click the "Authentication" tab
+*  Click the "Test configured authentication sources" link
+*. Log in as user1:user1pass
 
   To log in as an administrator
-*     Click the "Authentication" tab
-*     Click the "Login as administrator" link
-*     Log in as admin:secret
+*  Click the "Authentication" tab
+*  Click the "Login as administrator" link
+*  Log in as admin:secret
 
 4. Add your users with their necessary attributes to the idp
   Open a CLI window for the container. This can be done in two ways.
-*     There is a button for this in Docker Desktop in the Containers/Apps list view.
-*     Or you can run the following command replacing the longs string with your docker container process.
+*  There is a button for this in Docker Desktop in the Containers/Apps list view.
+*  Or you can run the following command replacing the longs string with your docker container process.
 
       `docker exec -it b93d64d232aa30be6fe36c348c1595a5b9e271ce96565e538ca71a88abb74076 /bin/sh`
 
