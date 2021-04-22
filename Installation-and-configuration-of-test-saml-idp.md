@@ -23,7 +23,7 @@ INSTRUCTIONS
 ```
 
 2. Run the docker container.
-  - My command was slightly different than the tutorial. It would not take the name argument, so I skipped it. Also note the values  entered. The two global variables will be used again later. If you are using devise_saml_authenticatable, the SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE will probably be the same as below. The SIMPLESAMLPHP_SP_ENTITY_ID can be whatever you want but you will need to set this inside your application configurations. The SIMPLESAMLPHP_SP_SINGLE_LOGOUT_SERVICE is where you want the IDP to send SAMLResponse and the user once the IDP logout SAMLRequest has been processed.
+  - My command was slightly different than the tutorial. It would not take the name argument, so I skipped it. Also note the values  entered. The three global variables will be used again later. If you are using devise_saml_authenticatable, the SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE will probably be the same as below. The SIMPLESAMLPHP_SP_ENTITY_ID can be whatever you want but you will need to set this inside your application configurations. The SIMPLESAMLPHP_SP_SINGLE_LOGOUT_SERVICE is where you want the IDP to send SAMLResponse and the user once the IDP logout SAMLRequest has been processed.
 
      ```
      docker run \
