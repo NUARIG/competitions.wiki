@@ -34,9 +34,9 @@ INSTRUCTIONS
      ```
 
   Double check that the container is running. This can be done one of three ways.
-*     Check in Docker Desktop or by
-*     navigate to http://localhost:8080/simplesaml
-*     CLI: command
+*  Check in Docker Desktop or by
+*  navigate to http://localhost:8080/simplesaml
+*  CLI: command
 
       `docker ps`
 
