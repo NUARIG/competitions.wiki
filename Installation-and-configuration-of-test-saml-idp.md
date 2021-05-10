@@ -23,7 +23,11 @@ INSTRUCTIONS
 ```
 
 2. Run the docker container.
-  - My command was slightly different than the tutorial. It would not take the name argument, so I skipped it. Also note the values  entered. The three global variables will be used again later. If you are using devise_saml_authenticatable, the SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE will probably be the same as below. The SIMPLESAMLPHP_SP_ENTITY_ID can be whatever you want but you will need to set this inside your application configurations. The SIMPLESAMLPHP_SP_SINGLE_LOGOUT_SERVICE is where you want the IDP to send SAMLResponse and the user once the IDP logout SAMLRequest has been processed.
+  - My command was slightly different than the tutorial. It would not take the name argument, so I skipped it. Also note the values  entered. 
+  The three global variables will be used again later. If you are using devise_saml_authenticatable, the 
+  SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE will probably be the same as below. The SIMPLESAMLPHP_SP_ENTITY_ID can be whatever you want but 
+  you will need to set this inside your application configurations. The SIMPLESAMLPHP_SP_SINGLE_LOGOUT_SERVICE is where you want the IDP to 
+  send SAMLResponse and the user once the IDP logout SAMLRequest has been processed.
 
      ```
      docker run \
@@ -35,61 +39,72 @@ INSTRUCTIONS
      -d kristophjunge/test-saml-idp
      ```
 
-  Double check that the container is running. This can be done one of three ways.
-*  Check in Docker Desktop
-*  navigate to http://localhost:8080/simplesaml
-*  CLI: command
+    Double check that the container is running. This can be done one of three ways.
+    *  Check in Docker Desktop
+    *  navigate to http://localhost:8080/simplesaml
+    *  CLI: command
 
-```
+  ```
       docker ps
-```
+  ```
 
 3. Test logging in as users
   The application comes with two default users. Test at least one of them  with the following.
 
-```
+  ```
   Users
   UID | Username | Password  | Group  | Email
   ==================================================================
   1   | user1    | user1pass | group1 | user1@example.com
   2   | user2    | user2pass | group2 | user2@example.com
-```
+  ```
 
   To test login
-*  Visit http://localhost:8080/simplesaml
-*  Click the "Authentication" tab
-*  Click the "Test configured authentication sources" link
-*  Log in as user1:user1pass
+  *  Visit http://localhost:8080/simplesaml
+  *  Click the "Authentication" tab
+  *  Click the "Test configured authentication sources" link
+  *  Log in as user1:user1pass
 
   To log in as an administrator
-*  Click the "Authentication" tab
-*  Click the "Login as administrator" link
-*  Log in as admin:secret
+   *  Click the "Authentication" tab
+   *  Click the "Login as administrator" link
+   *  Log in as admin:secret
 
 4. Add your users with their necessary attributes to the idp
-*  Open a CLI window for the container. This can be done in two ways.
-*  There is a button for this in Docker Desktop in the Containers/Apps list view.
-*  Or you can run the following command replacing the longs string with your docker container process.
+   *  Open a CLI window for the container. This can be done in two ways.
+   *  There is a button for this in Docker Desktop in the Containers/Apps list view.
+   *  Or you can run the following command replacing the longs string with your docker container process.
 
-```
+  ```
       docker exec -it <YOUR_DOCKER_PROCESS> /bin/sh
-```
+  ```
 
-5. Then add your users to the following file using the format below. Find a list of all my development users at the end of this file.
-    The attribute map here should use the lefthand values from your application's attribute map (found in the SP application's /config/competitions_config.yml file).
+5. Then add your users to the following file using the format below. The attribute map here should use the lefthand values from your application's attribute map (found in the SP application's /config/competitions_config.yml file).
 
     /var/www/simplesamlphp/config/authsources.php
 
+    You may add to the 'example-userpass' array. For example:      
 
-```
-    'jd1@x.edu:secret' => array(
-        'uid' => array('jd1@x.edu'),
-        'eduPersonAffiliation' => array('X'),
-        'email' => 'j-doe@x.edu',
-        'firstname' => 'John',
-        'lastname' => 'Doe',
+    ```
+    'abc123:secret' => array(
+        'uid' => array('abc123@example.edu'),
+        'eduPersonAffiliation' => array('anything'),
+        'email' => 'a-cee@example.edu',
+        'firstname' => 'Anthony',
+        'lastname' => 'Cee',
     ),
-```
+    'def456:secret' => array(
+        'uid' => array('def456@example.edu'),
+        'eduPersonAffiliation' => array('anything_else'),
+        'email' => 'd-frank@example.edu',
+        'firstname' => 'David',
+        'lastname' => 'Frank',
+    ),
+    ```
+
+  NOTE: We typically don't use eduPersonAffiliation, but you may differentiate user types with that setting if you need it.
+
+  Find a list of all my development users at the end of this file.
 
 CONGRATULATIONS: You now have an IDP running in a docker container.
 
