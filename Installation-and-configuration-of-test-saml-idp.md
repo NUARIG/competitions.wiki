@@ -113,7 +113,8 @@ You can now skip the SP section of the tutorial and do the following in your exi
 1. Open a browser to the following website to get the values to enter from the idp.
   http://localhost:8080/simplesaml/saml2/idp/metadata.php
 
-2. You will need to make changes to the following settings for devise_saml_authenticatable, whereever those are located. Below is where they are housed in ARIG's Competitions application.
+2. You will need to make changes to the following settings for devise_saml_authenticatable, whereever those are located. Below is where they are housed in ARIG's Competitions application in the following two files.
+  
   /config/secrets.yml
 
 ```
