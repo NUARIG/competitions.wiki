@@ -121,7 +121,7 @@ You can now skip the SP section of the tutorial and do the following in your exi
     idp_cert: <VALUE FOUND IN SIMPLE SAML METADATA AT X509Certificate of the above metadata URL>
 ```
 
-  /config/competitions_config_yaml
+  /config/competitions_config.yml
     Example from ARIG's Competitions application.
 
 
