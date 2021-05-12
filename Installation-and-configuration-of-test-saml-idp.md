@@ -144,9 +144,7 @@ You can now skip the SP section of the tutorial and do the following in your exi
       idp_sso_target_url: 'http://localhost:8080/simplesaml/saml2/idp/SSOService.php' #  found in the above URL (SingleSignOnService:Location)
 ```
   3. Restart the applications
-    
     A. Restart the docker container IDP through Docker Desktop with the restart button.
-
     B. Restart the server for your SP
 ```
      $ ctrl + c
