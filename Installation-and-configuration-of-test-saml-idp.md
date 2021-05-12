@@ -19,7 +19,7 @@ INSTRUCTIONS
 1. Pull the docker container
 
 ```
-    docker pull kristophjunge/test-saml-idp
+     $ docker pull kristophjunge/test-saml-idp
 ```
 
 2. Run the docker container.
@@ -30,7 +30,7 @@ INSTRUCTIONS
   send SAMLResponse and the user once the IDP logout SAMLRequest has been processed.
 
      ```
-     docker run \
+     $ docker run \
      -p 8080:8080 \
      -p 8443:8443 \
      -e SIMPLESAMLPHP_SP_ENTITY_ID=http://localhost:3000 \
@@ -45,7 +45,7 @@ INSTRUCTIONS
     *  CLI: command
 
   ```
-      docker ps
+      $ docker ps
   ```
 
 3. Test logging in as users
@@ -76,7 +76,7 @@ INSTRUCTIONS
    *  Or you can run the following command replacing the longs string with your docker container process.
 
   ```
-      docker exec -it <YOUR_DOCKER_PROCESS> /bin/sh
+      $ docker exec -it <YOUR_DOCKER_PROCESS> /bin/sh
   ```
 
 5. Then add your users to the following file using the format below. The attribute map here should use the lefthand values from your application's attribute map (found in the SP application's /config/competitions_config.yml file).
@@ -118,7 +118,7 @@ You can now skip the SP section of the tutorial and do the following in your exi
   /config/secrets.yml
 
 ```
-    idp_cert: <VALUE FOUND IN SIMPLE SAML METADATA AT X509Certificate of the above metadata URL>
+     idp_cert: <VALUE FOUND IN SIMPLE SAML METADATA AT X509Certificate of the above metadata URL>
 ```
 
   /config/competitions_config.yml
@@ -144,8 +144,14 @@ You can now skip the SP section of the tutorial and do the following in your exi
       idp_sso_target_url: 'http://localhost:8080/simplesaml/saml2/idp/SSOService.php' #  found in the above URL (SingleSignOnService:Location)
 ```
   3. Restart the applications
-    -Restart the docker container IDP through Docker Desktop
-    -Restart the server for your SP
+    
+    A. Restart the docker container IDP through Docker Desktop with the restart button.
+
+    B. Restart the server for your SP
+```
+     $ ctrl + c
+     $ rails s
+```
 
 CONGRATULATIONS: YOUR SP IS CONFIGURED.
 
